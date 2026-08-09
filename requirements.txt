@@ -1,0 +1,39 @@
+# ============================================================
+# Meridian — Python Codebase Knowledge Graph Tool
+# requirements.txt
+#
+# Install all dependencies with:
+#   pip install -r requirements.txt
+# ============================================================
+
+# --- Core parsing ---
+tree-sitter==0.21.3          # CST-based code parser (no LLM)
+tree-sitter-python==0.21.0   # Python grammar for tree-sitter
+
+# --- Graph storage ---
+networkx==3.3                # In-memory knowledge graph
+matplotlib==3.9.0            # Optional: graph visualisation
+
+# --- LLM integration ---
+anthropic==0.28.0            # Claude API client (batch summarisation)
+
+# --- Storage & caching ---
+SQLAlchemy==2.0.30           # ORM for SQLite summary cache
+
+# --- CLI ---
+click==8.1.7                 # Command-line interface framework
+rich==13.7.1                 # Beautiful terminal output & progress bars
+
+# --- Utilities ---
+python-dotenv==1.0.1         # Load API keys from .env file
+tqdm==4.66.4                 # Progress bars for long scans
+
+# --- Optional: Neo4j backend (only needed for neo4j export command) ---
+# neo4j==5.20.0              # Uncomment to enable: pip install neo4j
+
+# --- Optional: Interactive graph visualisation ---
+# pyvis==0.3.2               # Uncomment to enable: pip install pyvis
+
+# --- Dev / testing ---
+pytest==8.2.2                # Test runner
+pytest-cov==5.0.0            # Test coverage reports
